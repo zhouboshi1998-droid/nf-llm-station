@@ -98,7 +98,7 @@
   <div class="meta">
     <span>DeepSeek · GLM 智谱 · MiniMax · Qwen · Kimi · 豆包</span>
     <span>2026-06-17 · 06-28 增补 A5 投机解码 · 07-16 增补 A7 V4 推理优化 · 07-17 增补 A8 Kimi K3 / KDA · 07-25 增补 Part C 架构图鉴（11 模型原图）</span>
-    <span class="badge">主文 by_claude · A8 by_codex · 不含投资评级</span>
+    <span class="badge">主文 by_dude · A8 by_codex · 不含投资评级</span>
   </div>
 </header>
 
@@ -687,7 +687,7 @@ oₜ = Sₜᵀqₜ
     <tr><td><b>线性/滑窗混合</b></td><td>3/4 的层只记"一页固定大小的摘要"，1/4 的层保留精读兜底</td><td>线性层记忆恒定大小、几乎零 cache</td><td>Qwen3.5 · Kimi K3 · Step 3.5</td></tr>
   </table>
   <div class="keyline">一句话总纲：四条路线就是"读历史"的四个价位档。2026 上半年国产旗舰集体从第一档往后三档搬家（GLM-5 换 DSA、Qwen3.5/Kimi K3 换线性混合、Step 换滑窗），目标都是把"上下文越长越贵"这条成本曲线打平——这是 token 降价和 Agent 长任务算得起的架构层原因。</div>
-  <p class="dek">深读版（每张图逐个数字讲透）见本地文档：<code>InfraTech开源模型架构图鉴/架构图全解_11模型图解_by_claude.md</code>；与 A3/A7/A8 的关系：A 部讲"机制原理"，本部给"整机图纸"。</p>
+  <p class="dek">深读版（每张图逐个数字讲透）见本地文档：<code>InfraTech开源模型架构图鉴/架构图全解_11模型图解_by_dude.md</code>；与 A3/A7/A8 的关系：A 部讲"机制原理"，本部给"整机图纸"。</p>
 </section>
 
 <section id="c1">
@@ -827,7 +827,7 @@ oₜ = Sₜᵀqₜ
     <tr><td>Qwen3-VL 235B</td><td>235B/22B</td><td>GQA 64/4 头 + MRoPE + DeepStack</td><td>常规（图文同 cache）</td><td>128 选 8</td><td>256K</td></tr>
     <tr><td>Step 3.5 Flash</td><td>196B/11B</td><td>3×滑窗512 : 1×GQA</td><td>3/4 层窗口恒定</td><td>288+1 选 8</td><td>256K</td></tr>
   </table>
-  <p class="dek">模块级深潜（MLA 为何 prefill/decode 走两套算法、DSA 检索器内部构造）：本地库 <code>deepseek_v3/MLA_MHA·MQA.jpg</code>、<code>deepseek_v3_2/DSA_MHA·MQA.jpg</code> 四张原图 + <code>架构图全解_11模型图解_by_claude.md</code> 第三节。</p>
+  <p class="dek">模块级深潜（MLA 为何 prefill/decode 走两套算法、DSA 检索器内部构造）：本地库 <code>deepseek_v3/MLA_MHA·MQA.jpg</code>、<code>deepseek_v3_2/DSA_MHA·MQA.jpg</code> 四张原图 + <code>架构图全解_11模型图解_by_dude.md</code> 第三节。</p>
 </section>
 
 
@@ -885,7 +885,7 @@ oₜ = Sₜᵀqₜ
 <footer>
   <p><b>source 说明</b>：主文是 Claude 综合公开技术资料（arXiv/GitHub/官方 blog，B/C 级）+ 本地三家纪要的技术解读；A8 Kimi K3/KDA 由 Codex 于 2026-07-17 依据 Kimi 官方博客、Kimi Linear 官方论文与 Attention Residuals 官方仓库补充。架构与训练细节不作为具体数字一手 source，数字以原始 source 为准。不含投资评级。SWE-bench 类分数有污染 + harness 噪声，只看量级。</p>
   <h4>Part C sources：架构图鉴（07-25 增补）</h4>
-  <p><a href="https://github.com/CalvinXKY/InfraTech/tree/main/models">CalvinXKY/InfraTech models/（架构原图出处，作者基于官方 config.json + transformers 源码绘制，B 级）</a> · 本地全量镜像与深读版图解：<code>4-模型层/InfraTech开源模型架构图鉴/</code>（含 架构图全解_11模型图解_by_claude.md 与 MLA/DSA 模块深潜四图）· Kimi K3 图为草稿版（C 级，权重发布后待定稿）</p>
+  <p><a href="https://github.com/CalvinXKY/InfraTech/tree/main/models">CalvinXKY/InfraTech models/（架构原图出处，作者基于官方 config.json + transformers 源码绘制，B 级）</a> · 本地全量镜像与深读版图解：<code>4-模型层/InfraTech开源模型架构图鉴/</code>（含 架构图全解_11模型图解_by_dude.md 与 MLA/DSA 模块深潜四图）· Kimi K3 图为草稿版（C 级，权重发布后待定稿）</p>
   <h4>外部 sources（稀疏注意力）</h4>
   <p><a href="https://www.marktechpost.com/2026/04/24/deepseek-ai-releases-deepseek-v4-compressed-sparse-attention-and-heavily-compressed-attention-enable-one-million-token-contexts/">DeepSeek-V4 CSA/HCA — MarkTechPost</a> · <a href="https://sebastianraschka.com/llm-architecture-gallery/deepseek-sparse-attention/">DSA 原理 — Sebastian Raschka</a> · <a href="https://www.minimax.io/blog/minimax-m3">MiniMax M3 官方 blog</a> · <a href="https://openlm.ai/glm-5.2/">GLM-5.2 — OpenLM.ai</a></p>
   <h4>外部 sources（投机解码 DSpark · 06-28 增补）</h4>
@@ -898,7 +898,7 @@ oₜ = Sₜᵀqₜ
   <p><a href="https://github.com/THUDM/slime">slime（智谱 RL 框架）</a> · <a href="https://arxiv.org/pdf/2508.06471">GLM-4.5 ARC</a> · <a href="https://arxiv.org/html/2512.02556v1">DeepSeek V3.2</a> · <a href="https://qwenlm.github.io/blog/qwen3-coder/">Qwen3-Coder</a> · <a href="https://arxiv.org/abs/2507.20534">Kimi K2</a> · <a href="https://www.morphllm.com/best-ai-model-for-coding">harness 噪声 caveat</a> · <a href="https://kilo.ai/open-source-models">kilo.ai 榜单</a></p>
   <h4>本地 raw / wiki</h4>
   <p>本地纪要：20260429 DeepSeek V4 · 20260612 MiniMax IR · 20260614 智谱专家访谈 ｜ 入口 wiki：国内大模型梯队 / AI模型与应用层 / MiniMax</p>
-  <p style="margin-top:14px;color:var(--hint);">主文 by_claude · 2026-06-17（06-28 A5 / 07-16 A7）· A8 Kimi K3/KDA by_codex · 2026-07-17 · 配套 md 正文见同目录 20260617_国产大模型技术横切_稀疏注意力与coding能力_by_claude.md · DSpark 原论文 PDF 见同目录 20260627_DSpark论文_DeepSeek北大_原文.pdf</p>
+  <p style="margin-top:14px;color:var(--hint);">主文 by_dude · 2026-06-17（06-28 A5 / 07-16 A7）· A8 Kimi K3/KDA by_codex · 2026-07-17 · 配套 md 正文见同目录 20260617_国产大模型技术横切_稀疏注意力与coding能力_by_dude.md · DSpark 原论文 PDF 见同目录 20260627_DSpark论文_DeepSeek北大_原文.pdf</p>
 </footer>
 
 </div>

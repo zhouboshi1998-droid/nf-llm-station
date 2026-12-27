@@ -226,7 +226,7 @@
 <script>
 /*DATA_START*/  /* 更新：数据点改 panel[]；框架/案例改 axioms[]/axes[]（每个变量含 cls类别 imp贡献度 mc机制 case案例 eff效果） */
 const DATA = {
-  meta:{ as_of:"2026-07-01", scope:"4 轴 · 34 变量（每个含案例+效果+贡献度）· 16 追踪指标", badge:"by_claude · 案例为图示、数字带 A/B/C · 不含投资评级" },
+  meta:{ as_of:"2026-07-01", scope:"4 轴 · 34 变量（每个含案例+效果+贡献度）· 16 追踪指标", badge:"by_dude · 案例为图示、数字带 A/B/C · 不含投资评级" },
   lede:'一句话：<span class="key">单 token 成本 = 每 GPU·小时多少钱 ÷ 每 GPU·小时吐多少 token</span>，再乘两个楔子（成本→账单、token→任务）。34 个变量都挂在这个等式上。这版给每个变量配了<b>具体案例 + 量化效果（点开看）</b>、标了<b>贡献度 ★</b>、并区分<b>硬件 / 软件·算法</b>——先看 §01 结论榜，再按需展开。',
   axioms:[
     {tag:"公理 1 · 经济｜折旧", t:"GPU 是按秒贬值的机器，你租的是「开机时间」",
@@ -466,7 +466,7 @@ function build(){
     '<b>怎么更新</b>：只改 <code>/*DATA_START*/ … /*DATA_END*/</code> 里的 <code>DATA</code> —— 数据点改 <code>panel[]</code>；变量的 案例/效果/贡献度 改 <code>axes[].groups[].vars[]</code>（字段 cls类别 / imp贡献度 / mc机制 / case案例 / eff效果）；保存双击打开，无依赖。<br>'+
     '<b>投资含义（硬件 vs 软件的关键）</b>：硬件降本（A8/B2/B5…）被 NVDA/HBM 用定价权和稀缺吃掉→利好硬件链；软件·算法降本（B6/B7/B10/B11/B12…）是"免费的"、会被开源与竞争商品化传给客户→利好应用层与买方、压推理服务商与 commodity API。<br>'+
     '<span class="warn">⚠ 案例为图示、效果数字均标 A/B/C；C 级（吞吐阶梯 / 17x·32x / $0.99 / 300:1 / MFU 等）为 SemiAnalysis 专有基准或估算、无第三方复现 → 当分析师观点用，勿 pass-through 当事实。MLA/MoE 数字来自 DeepSeek 公开技术报告（B）。</span><br>'+
-    '<span style="color:var(--hint)">配套 md：20260701_推理端Token成本驱动变量框架_可更新追踪_by claude.md · 入口 wiki：AI算力超级周期 / 大模型MaaS产业架构</span>';
+    '<span style="color:var(--hint)">配套 md：20260701_推理端Token成本驱动变量框架_可更新追踪_by dude.md · 入口 wiki：AI算力超级周期 / 大模型MaaS产业架构</span>';
 
   scrollSpy();
 }
